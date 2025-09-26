@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منيو نيلوفر</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Marhey:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #FEFBF6;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Marhey', cursive;
+    }
+
+    /* شاشة الانتظار */
+    #splash {
+      position: fixed;
+      inset: 0;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      z-index: 9999;
+      transition: opacity 1s ease;
+    }
+    #splash.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .loader img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      animation: spin 4s linear infinite;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- شاشة الانتظار -->
+  <div id="splash">
+    <div class="loader">
+      <!-- الصورة التي أرسلتها -->
+      <img src="https://i.imgur.com/ZSgw2VX.jpeg" alt="شعار نيلوفر">
+    </div>
+    <!-- كلمة نيلوفر -->
+    <h1 class="mt-4 text-3xl font-bold text-pink-600">نيلوفر</h1>
+  </div>
+
+  <!-- الهيدر -->
+  <header class="bg-pink-600 text-white shadow-lg">
+    <div class="bg-black bg-opacity-20">
+      <div class="container mx-auto px-6 py-16 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold font-display">منيو نيلوفر</h1>
+        <p class="text-lg md:text-xl mt-3">نيلوفر، لمسة من الجمال في كل باقة ✨</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- المحتوى -->
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+    <p class="text-center text-gray-600 text-lg">هنا سيكون محتوى المنيو الخاص بالزهور 🌹</p>
+  </div>
+
+
+
+  <script>
+    // إخفاء شاشة الانتظار بعد 3 ثوانٍ
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('splash').classList.add('hidden');
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة زهور نيلوفر</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Marhey:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #FEFBF6;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Marhey', cursive;
+        }
+        .bg-hero {
+            background-image: url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1965&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-hero text-white shadow-lg">
+        <div class="bg-black bg-opacity-40">
+            <div class="container mx-auto px-6 py-16 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold font-display">منيو نيلوفر</h1>
+                <p class="text-lg md:text-xl mt-3">نيلوفر، لمسة من الجمال في كل باقة ✨</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+
+        <!-- Delivery Information -->
+        <div class="bg-pink-50 border-r-4 border-pink-400 p-6 rounded-xl shadow-md mb-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3">معلومات التوصيل</h2>
+            <p class="text-gray-700 text-lg">التوصيل متوفر داخل البصرة فقط.</p>
+            <ul class="list-disc list-inside mt-2 text-gray-600 space-y-1">
+                <li><span class="font-semibold">داخل مركز المدينة:</span> 3,000 دينار عراقي</li>
+                <li><span class="font-semibold">الأقضية والنواحي:</span> 5,000 دينار عراقي</li>
+            </ul>
+        </div>
+
+        <!-- Menu -->
+        <main id="menu">
+            <!-- Bouquets Section -->
+            <section id="bouquets">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center border-b-2 border-pink-200 pb-4">قائمة الأسعار</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                 
+   <!-- Product Card 1 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/e9HIE9O.jpeg" alt="وردة واحدة" class="w-full h-80 object-cover">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">وردة واحدة مع التغليف</h3>
+    <p class="text-gray-600 mt-2 text-sm">هدية بسيطة وأنيقة.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">4,000 دينار</span>
+    </div>
+  </div>
+</div>
+
+
+                    
+                   <!-- Product Card 2 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/8654fb0.jpeg" alt="باقة الورد العادي" class="w-full h-80 object-cover">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">باقة الورد العادي</h3>
+    <p class="text-gray-600 mt-2 text-sm">من وردتين إلى ثمان وردات.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">3,500 - 8,000 دينار</span>
+    </div>
+  </div>
+</div>
+
+                    
+<!-- Product Card 3 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/TpTEJhX.jpeg" alt="7 وردات" class="w-full h-80 object-cover object-center">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">باقة 7 وردات</h3>
+    <p class="text-gray-600 mt-2 text-sm">باقة متوسطة الحجم وجذابة.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">15,000 دينار</span>
+    </div>
+  </div>
+</div>
+
+                    
+                   <!-- Product Card 4 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/BRR8Ft1.jpeg" alt="باقات الورد الكبيرة" class="w-full h-80 object-cover">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">باقات الورد الكبيرة</h3>
+    <p class="text-gray-600 mt-2 text-sm">من 18 وردة فما فوق.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">60,000 - 120,000 دينار</span>
+    </div>
+  </div>
+</div>
+
+                    
+               <!-- Product Card 5 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/1hrQhzS.jpeg" alt="باقة VIP" class="w-full h-80 object-cover">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">⭐ باقة VIP ⭐</h3>
+    <p class="text-gray-600 mt-2 text-sm">أفخم باقات الورود الحمراء مع تغليف فاخر.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">يبدأ من 50,000 دينار</span>
+    </div>
+  </div>
+</div>
+
+
+         <!-- Product Card 6 -->
+<div class="bg-white rounded-2xl shadow-md overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+  <img src="https://i.imgur.com/dP8Ik9C.jpeg" alt="مسكات تخرج وهدايا" class="w-full h-80 object-cover">
+  <div class="p-5 text-center">
+    <h3 class="text-xl font-bold text-gray-900">مسكات تخرج وهدايا</h3>
+    <p class="text-gray-600 mt-2 text-sm">يتم تحديد السعر حسب الطلب ونوع الورد.</p>
+    <div class="mt-4">
+      <span class="text-2xl font-bold text-pink-500">حسب الطلب</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+     <!-- Instagram Section -->
+<section class="bg-pink-50 py-10 mt-16">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">تابعونا على إنستغرام</h2>
+        <p class="text-gray-600 mb-6">شاهدوا أحدث الباقات والتصاميم لدينا على صفحتنا الرسمية 🌹</p>
+        <a href="https://www.instagram.com/nily_store1" target="_blank" 
+           class="inline-flex items-center px-6 py-3 bg-pink-500 text-white font-bold rounded-full shadow-md hover:bg-pink-600 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" 
+                 class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.88a1.12 1.12 0 1 1-2.25 0 1.12 1.12 0 0 1 2.25 0z"/>
+            </svg>
+            @nily_store1
+        </a>
+    </div>
+</section>
